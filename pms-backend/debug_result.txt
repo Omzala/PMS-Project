@@ -1,0 +1,13 @@
+
+--- ALL DEPARTMENTS ---
+Name: 'Canada Department', Code: 'CAN', ID: 600000000000000000000001
+Name: 'Admin Department', Code: 'ADM', ID: 69142776c991abc659909c11
+Name: 'Mumbai Department', Code: 'BOM', ID: 6914783be438d80335447ead
+Name: 'HR Department', Code: 'DEP100544', ID: 69313a1f9022e7299753eab7
+Name: 'Vigilance Department', Code: 'DEP740909', ID: 69313a569022e7299753eb11
+
+--- TARGET USER ---
+User Found: Anuj Parikh
+Role: HOD
+Department Info: 69313a1f9022e7299753eab7
+Department Name (Raw): 'HR Department'
